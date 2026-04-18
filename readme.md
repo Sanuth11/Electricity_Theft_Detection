@@ -50,4 +50,4 @@ cd Electricity-Theft-Detection-On-Smart-Grids
 pip install -r requirements.txt
 
 3. Run the project:
-python main.py
+python app.py
