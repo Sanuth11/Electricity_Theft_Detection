@@ -88,14 +88,17 @@
             
 			<div class="col-md-12 col-sm-12 col-xs-12" style="margin-left:460px;">
 		  
-          <form action="http://localhost:5000/preview" name="fs" id="fs" method="post" enctype=multipart/form-data>
+          <form action="{{ url_for('preview') }}" name="fs" id="fs" method="post" enctype="multipart/form-data">
                        <br/>
                       <input type="file" name="datasetfile" id="file1" required /> 
                        <br/>
 					   <br/>
 					   <br/>
-                    <input type="submit" style="margin-right:250px" class="btn btn-primary btn-large" value="Upload"> 
+                    <input type="submit" style="margin-right:250px" class="btn btn-primary btn-large" value="Upload & Continue"> 
                       </form>
+                      <div class="text-center mt-3">
+                          <a href="{{ url_for('prediction') }}" class="btn btn-outline-primary">Go to Prediction</a>
+                      </div>
       </div>
 			
 			
